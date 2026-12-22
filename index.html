@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Italy ↔ India Flight Rates — Punjabi Families ke liye</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f6f8f6;color:#14261a}
+header{background:linear-gradient(90deg,#0a7a3d,#fff,#e07b1f);padding:22px 16px;text-align:center}
+h1{margin:0;font-size:26px} .sub{color:#334}
+main{max-width:760px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0001}
+.price{font-size:28px;font-weight:800;color:#0a7a3d}
+.badge{background:#0a7a3d;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px}
+.warn{color:#b35400;font-size:14px}
+button{background:#0a7a3d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px}
+input,select{padding:11px;border:1px solid #bbb;border-radius:10px;width:100%;margin:6px 0;box-sizing:border-box}
+small{color:#666}
+</style>
+</head>
+<body>
+<header><h1>✈️ Italy ↔ India Flight Rates</h1><p class="sub">Punjabi / Indian families ke liye — 2 bags 23+23 kg ke saath rate</p></header>
+<main>
+<div class="card"><h2>Rome → Delhi</h2>
+<p><span class="price">€307</span> Etihad, 16 Feb 2027, Abu Dhabi stop <span class="warn">— baggage confirm karna hai</span></p>
+<p><span class="price">€472</span> Ethiopian, 10 Feb 2027 <span class="badge">2 checked bags 23+23 kg</span> + cabin bag</p>
+<p><span class="price">€471</span> ITA direct, 15 Jan 2027, 7h 50m <span class="warn">— sirf 1 checked bag, dooja bag alag</span></p>
+</div>
+<div class="card"><h2>Delhi → Rome</h2>
+<p><span class="price">€266</span> Saudi, 2 Feb 2027, Riyadh stop <span class="warn">— baggage confirm karna hai</span></p>
+<p><span class="price">€455</span> Saudi Flex, 10 Feb 2027 <span class="badge">2 checked bags 23+23 kg</span> + cabin bag</p>
+<p><span class="price">€428</span> ITA direct, 16 Feb 2027</p>
+</div>
+<div class="card"><h2>🔔 Mera Budget</h2>
+<p>Apna route te budget save kar lo, taan ki rate dekhde vele yaad rahe kinne tak ticket leni hai:</p>
+<select id="route"><option>Rome → Delhi</option><option>Delhi → Rome</option><option>Milan → Delhi</option><option>Rome → Amritsar</option></select>
+<input id="budget" type="number" placeholder="Budget € (jiven 300)">
+<button onclick="saveAlert()">Budget save karo</button>
+<p id="msg"></p>
+<small>Note: eh budget sirf tuhade apne phone/computer vich save hunda hai. Haje automatic WhatsApp/email alert nahi aunda — oh agle version vich aau.</small>
+</div>
+<small>Rates checked 22 Dec 2026. Flight rates badalde rehnde ne — booking ton pehla rate dubara confirm karo. Baggage: aam taur te checked bag 23 kg, cabin bag 7 kg, har airline da hisaab alag ho sakda hai.</small>
+</main>
+<script>
+function saveAlert(){
+  const a={route:route.value,budget:budget.value,at:new Date().toISOString()};
+  localStorage.setItem('flightBudget',JSON.stringify(a));
+  msg.textContent='✅ Budget save ho gaya: '+a.route+', €'+a.budget+' tak. Eh sirf is device vich save hai.';
+}
+</script>
+</body>
+</html>
