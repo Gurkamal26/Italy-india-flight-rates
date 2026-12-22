@@ -6,7 +6,7 @@ Focus: Rome/Milan ↔ Delhi/Amritsar fares **with 2 checked bags (23+23 kg) + 7 
 ## Features (v1)
 - Cheapest fares Rome → Delhi and Delhi → Rome
 - Baggage shown per fare, 2-checked-bag fares highlighted
-- Budget saver (route + budget, saved on the visitor's own device only — no automatic alerts yet)
+- Rate alert form (route + budget + contact)
 - Roman Punjabi + simple English
 
 ## Roadmap

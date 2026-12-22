@@ -3,50 +3,104 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Italy ↔ India Flight Rates — Punjabi Families ke liye</title>
+<title>Italy ↔ India Flight Rates — 2 Bags 23+23 kg | Punjabi Families</title>
+<meta name="description" content="Rome/Milan to Delhi/Amritsar flight rates with 2 checked bags 23+23kg + 7kg cabin, for Punjabi and Indian families in Italy.">
 <style>
-body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f6f8f6;color:#14261a}
-header{background:linear-gradient(90deg,#0a7a3d,#fff,#e07b1f);padding:22px 16px;text-align:center}
-h1{margin:0;font-size:26px} .sub{color:#334}
-main{max-width:760px;margin:auto;padding:16px}
-.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #0001}
-.price{font-size:28px;font-weight:800;color:#0a7a3d}
-.badge{background:#0a7a3d;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px}
-.warn{color:#b35400;font-size:14px}
-button{background:#0a7a3d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px}
-input,select{padding:11px;border:1px solid #bbb;border-radius:10px;width:100%;margin:6px 0;box-sizing:border-box}
-small{color:#666}
+*{box-sizing:border-box}body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f7f4;color:#14261a}
+header{background:linear-gradient(90deg,#0a7a3d 33%,#fff 33% 66%,#e07b1f 66%);padding:8px}
+.hero{text-align:center;padding:22px 14px 6px}h1{margin:0;font-size:27px}.sub{color:#445}
+main{max-width:780px;margin:auto;padding:14px}
+.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 12px #0001}
+.fare{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee;flex-wrap:wrap}
+.fare:last-child{border:0}.price{font-size:26px;font-weight:800;color:#0a7a3d;white-space:nowrap}
+.badge{background:#0a7a3d;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;white-space:nowrap}
+.warn{color:#b35400;font-size:14px}.muted{color:#667;font-size:14px}
+button,.btn{background:#0a7a3d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;text-decoration:none;display:inline-block;cursor:pointer}
+.btn.wa{background:#25d366}.btn.alt{background:#e07b1f}
+input,select{padding:11px;border:1px solid #bbb;border-radius:10px;width:100%;margin:6px 0;font-size:16px}
+label{font-size:14px;color:#445}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+footer{text-align:center;color:#667;font-size:13px;padding:20px}
 </style>
 </head>
 <body>
-<header><h1>✈️ Italy ↔ India Flight Rates</h1><p class="sub">Punjabi / Indian families ke liye — 2 bags 23+23 kg ke saath rate</p></header>
+<header></header>
+<div class="hero"><h1>✈️ Italy ↔ India Flight Rates</h1>
+<p class="sub">Punjabi / Indian families ke liye — <b>2 bags 23+23 kg + 7 kg cabin</b> ke saath rate<br>
+<small>Rates checked 22 Dec 2026 · rate badalde rehnde ne, booking ton pehla confirm karo</small></p></div>
 <main>
+
+<div class="card"><h2>🔎 Apni flight labho</h2>
+<div class="row">
+<div><label>Kithon</label><select id="from"><option value="FCO">Rome (FCO)</option><option value="MXP">Milan (MXP)</option><option value="BLQ">Bologna (BLQ)</option><option value="VCE">Venice (VCE)</option><option value="DEL">Delhi (DEL)</option><option value="ATQ">Amritsar (ATQ)</option></select></div>
+<div><label>Kithon nu</label><select id="to"><option value="DEL">Delhi (DEL)</option><option value="ATQ">Amritsar (ATQ)</option><option value="FCO">Rome (FCO)</option><option value="MXP">Milan (MXP)</option></select></div>
+</div>
+<div class="row"><div><label>Jaana (date)</label><input id="date" type="date"></div>
+<div><label>Wapas (return, je hai)</label><input id="rdate" type="date"></div></div>
+<label>Kinane bande</label><select id="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+<button onclick="search()">Rate dekho</button>
+<p class="muted">Eh Google Flights kholega tuhadi date de live rate naal. Baggage othe confirm kar lena — 2 bag wali ticket chuno.</p>
+</div>
+
 <div class="card"><h2>Rome → Delhi</h2>
-<p><span class="price">€307</span> Etihad, 16 Feb 2027, Abu Dhabi stop <span class="warn">— baggage confirm karna hai</span></p>
-<p><span class="price">€472</span> Ethiopian, 10 Feb 2027 <span class="badge">2 checked bags 23+23 kg</span> + cabin bag</p>
-<p><span class="price">€471</span> ITA direct, 15 Jan 2027, 7h 50m <span class="warn">— sirf 1 checked bag, dooja bag alag</span></p>
+<div class="fare"><div><b>Etihad</b> · 16 Feb 2027 · Abu Dhabi stop<br><span class="warn">Baggage confirm karna hai</span></div><div class="price">€307</div></div>
+<div class="fare"><div><b>Ethiopian</b> · 10 Feb 2027 · Addis Ababa stop<br><span class="badge">2 checked bags 23+23 kg</span> <span class="muted">+ cabin bag</span></div><div class="price">€472</div></div>
+<div class="fare"><div><b>ITA direct</b> · 15 Jan 2027 · 7h 50m, koi stop nahi<br><span class="warn">Sirf 1 checked bag — dooja bag alag khareedna pau</span></div><div class="price">€471</div></div>
 </div>
+
 <div class="card"><h2>Delhi → Rome</h2>
-<p><span class="price">€266</span> Saudi, 2 Feb 2027, Riyadh stop <span class="warn">— baggage confirm karna hai</span></p>
-<p><span class="price">€455</span> Saudi Flex, 10 Feb 2027 <span class="badge">2 checked bags 23+23 kg</span> + cabin bag</p>
-<p><span class="price">€428</span> ITA direct, 16 Feb 2027</p>
+<div class="fare"><div><b>Saudi</b> · 2 Feb 2027 · Riyadh stop<br><span class="warn">Baggage confirm karna hai</span></div><div class="price">€266</div></div>
+<div class="fare"><div><b>Saudi Flex</b> · 10 Feb 2027<br><span class="badge">2 checked bags 23+23 kg</span> <span class="muted">+ cabin bag</span></div><div class="price">€455</div></div>
+<div class="fare"><div><b>ITA direct</b> · 16 Feb 2027</div><div class="price">€428</div></div>
 </div>
-<div class="card"><h2>🔔 Mera Budget</h2>
-<p>Apna route te budget save kar lo, taan ki rate dekhde vele yaad rahe kinne tak ticket leni hai:</p>
-<select id="route"><option>Rome → Delhi</option><option>Delhi → Rome</option><option>Milan → Delhi</option><option>Rome → Amritsar</option></select>
+
+<div class="card"><h2>🧳 Baggage samjho</h2>
+<p>Sasti ticket vich aksar sirf <b>1 bag</b> hunda hai. Dooja 23 kg bag baad vich khareedna mehnga painda hai. Is layi rate hamesha <b>2 bag samet</b> compare karo.</p>
+<p class="muted">Aam taur te checked bag 23 kg, cabin bag 7 kg hunda hai. Har airline da hisaab alag ho sakda hai, booking vele confirm karo.</p>
+</div>
+
+<div class="card"><h2>🔔 Budget save karo</h2>
+<p>Apna route te budget save kar lo is phone vich. <span class="muted">Automatic alert haje nahi aunda — eh agla step hai.</span></p>
+<select id="route"><option>Rome → Delhi</option><option>Delhi → Rome</option><option>Milan → Delhi</option><option>Rome → Amritsar</option><option>Milan → Amritsar</option></select>
 <input id="budget" type="number" placeholder="Budget € (jiven 300)">
-<button onclick="saveAlert()">Budget save karo</button>
-<p id="msg"></p>
-<small>Note: eh budget sirf tuhade apne phone/computer vich save hunda hai. Haje automatic WhatsApp/email alert nahi aunda — oh agle version vich aau.</small>
+<button onclick="saveAlert()">Save karo</button><p id="msg"></p>
 </div>
-<small>Rates checked 22 Dec 2026. Flight rates badalde rehnde ne — booking ton pehla rate dubara confirm karo. Baggage: aam taur te checked bag 23 kg, cabin bag 7 kg, har airline da hisaab alag ho sakda hai.</small>
+
+
+<div class="card"><h2>📅 Kehda mahina sasta hai?</h2>
+<p><b>December:</b> mehnga (Christmas) — Rome→Delhi €675 ton shuru</p>
+<p><b>January:</b> vichkarla — €372 ton shuru, direct €471</p>
+<p><b>February:</b> sab ton sasta — €307 ton shuru, Delhi→Rome €266</p>
+<p class="muted">Eh 22 Dec 2026 de check kite rate ne, andaza layi. Pakki date da rate upar search karke dekho.</p>
+</div>
+
+<div class="card"><h2>❓ Aam sawal</h2>
+<p><b>2 bag 23+23 kg kehdi airline dindi hai?</b><br>Ethiopian te Saudi Flex vich 2 checked bag shamil mile. ITA direct te Qatar sasti ticket vich sirf 1 bag si.</p>
+<p><b>Direct flight changi hai ja stop wali?</b><br>Direct 7–8 ghante, stop wali 12–25 ghante. Je bache naal ne taan direct ja chhota stop changa hai.</p>
+<p><b>Ticket kadon leni chahidi hai?</b><br>Aam taur te 6–10 hafte pehla rate changa hunda hai. December layi hor pehla le layi.</p>
+<p><b>Permesso naal India ja sakde haan?</b><br>Permesso valid hona chahida hai te passport vi. Wapas aun ton pehla expiry check kar layi. Hor jaankari <a href="https://guestglobe.com">GuestGlobe</a> te hai.</p>
+</div>
+<div class="card" style="text-align:center">
+<p><b>Eh app dostan naal share karo</b></p>
+<a class="btn wa" href="https://wa.me/?text=Italy%20to%20India%20flight%20rates%202%20bags%20ke%20saath%3A%20https%3A%2F%2Fgurkamal26.github.io%2FItaly-india-flight-rates%2F" target="_blank" rel="noopener">WhatsApp te share karo</a>
+<p class="muted">Italy vich rehn wale Punjabi parivaaran layi guide: <a href="https://guestglobe.com">GuestGlobe</a></p>
+</div>
 </main>
+<footer>Italy ↔ India Flight Rates · Rates change often — always confirm price and baggage before booking.</footer>
 <script>
+function search(){
+  const d=date.value; if(!d){alert('Pehla date chuno');return}
+  let q=`Flights from ${from.value} to ${to.value} on ${d} for ${pax.value} passengers`;
+  if(rdate.value) q+=` returning ${rdate.value}`;
+  window.open('https://www.google.com/travel/flights?q='+encodeURIComponent(q),'_blank');
+}
 function saveAlert(){
   const a={route:route.value,budget:budget.value,at:new Date().toISOString()};
   localStorage.setItem('flightBudget',JSON.stringify(a));
-  msg.textContent='✅ Budget save ho gaya: '+a.route+', €'+a.budget+' tak. Eh sirf is device vich save hai.';
+  msg.textContent='✅ Save ho gaya: '+a.route+', budget €'+a.budget+'. Automatic alert haje nahi aunda.';
 }
+const saved=localStorage.getItem('flightBudget');
+if(saved){const a=JSON.parse(saved);msg.textContent='Tuhada save kita budget: '+a.route+' — €'+a.budget}
 </script>
 </body>
 </html>
